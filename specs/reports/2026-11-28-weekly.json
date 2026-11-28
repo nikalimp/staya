@@ -1,0 +1,27 @@
+{
+  "title": "Отчёт недели: STAYA",
+  "period": "23.11–29.11.2026",
+  "date": "28.11.2026",
+  "kpi": [
+    {
+      "label": "Домен",
+      "value": "Тест",
+      "note": "staya.nikalimp.ru"
+    },
+    {
+      "label": "Доступность",
+      "value": "200",
+      "note": "все 7 ботов — 200"
+    },
+    {
+      "label": "site-audit Must",
+      "value": "1",
+      "note": "нет sitemap.xml"
+    },
+    {
+      "label": "PageSpeed mob.",
+      "value": "67",
+      "note": "TBT 9.7 s (Three.js)"
+    }
+  ]
+}
